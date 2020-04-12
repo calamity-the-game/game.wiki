@@ -16,7 +16,7 @@ Give support to english and portuguese. More languages may become available in t
 Player logs in, or selects only one alias, and is assigned a piece of land (you may be able to choose difficulty level) and will have to take care of your population.
 
 ## Development Phases
-1ª Phase
+### 1ª Phase
 First phase of the project consists in having the minimum features to start play. Implement the game by turns where the player plays day by day. Ending your day, click End Day and move on to the next day with new information and decide actions to take:
 * Registration of players
 * Play with COVID-19 virus
@@ -25,19 +25,19 @@ First phase of the project consists in having the minimum features to start play
 * Only 1 map
 * Manage buildings
 
-2ª Phase
+### 2ª Phase
 At this stage, we should have more maps and add more strategy to resources. Have different levels of difficulty per map, and think about the player's evolution:
 * Add more maps
 * Streamline resource management
 * Player evolution
 * Difficulty levels
 
-3ª Phase
+### 3ª Phase
 Add more viruses to the game. They must be known viruses and they must come with all their characteristics and particularities. Add events that happen unexpectedly and that force the player to make faster decisions:
 * Add more viruses
 * Add random events
 
-4ª Phase
+### 4ª Phase
 * Add multiplayer mode
 
 ## Resources
