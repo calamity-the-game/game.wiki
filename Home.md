@@ -49,52 +49,52 @@ Add more viruses to the game. They must be known viruses and they must come with
 ## Buildings 
 Any of the following building resources dependencies may change in the future.
 * Schools
-** 5 civilians are needed to create 1 Lab Tech
-** 10 civilians are needed to create 1 Doctor
-** 2 civilians are needed to create 1 Agent
+     * 5 civilians are needed to create 1 Lab Tech
+     * 10 civilians are needed to create 1 Doctor
+     * 2 civilians are needed to create 1 Agent
 * Hospitals
-** 20 Doctors are needed to create 1 Hospital
+     * 20 Doctors are needed to create 1 Hospital
 * Laboratories
-** 10 Lab Techs are needed to create 1 Laboratory
-** Production:
-*** Vaccines
-*** Hospital clothes
-*** Ventilators
-*** Gloves
-*** Disinfectant
-*** Masks
+     * 10 Lab Techs are needed to create 1 Laboratory
+     * Production:
+          * Vaccines
+          * Hospital clothes
+          * Ventilators
+          * Gloves
+          * Disinfectant
+          * Masks
 * Police Stations
-** 15 Law Enforcement Agents are needed to create a Police Station
+     * 15 Law Enforcement Agents are needed to create a Police Station
 
 It is possible to update the building by always doubling the resources that were needed to reach the current level.
 
 ## Parameters
 ### Country
 * Population status:
-** Healthy
-** Suspects
-** Infected
-** Recovered
-** Interned
-** Patients In Intensive Care
-** Deaths
+     * Healthy
+     * Suspects
+     * Infected
+     * Recovered
+     * Interned
+     * Patients In Intensive Care
+     * Deaths
 * Population discontent
 * Popularity of the country's conductor (will be the player)
 * Country treasury
 * Events:
-** Revolts
-** People who don't believe what's going on
+     * Revolts
+     * People who don't believe what's going on
 * Borders State:
-** Open
-** Conditioned
-** Closed
-** It takes 50 policemen to control a border.
+     * Open
+     * Conditioned
+     * Closed
+     * It takes 50 policemen to control a border.
 * Medical equipment available
-** Ventilators
-** Masks
-** Disinfectants
-** Scrubs
-** Gloves
+     * Ventilators
+     * Masks
+     * Disinfectants
+     * Scrubs
+     * Gloves
 
 ### Vírus
 * Percentage of infectiousness (speed of propagation)
@@ -102,42 +102,42 @@ It is possible to update the building by always doubling the resources that were
 * Percentage of severity (symptoms)
 * Incubation period (covid19 is 2 weeks)
 * Transmission:
-** Through the air
-** By touch
-** By changing fluids
+     * Through the air
+     * By touch
+     * By changing fluids
 * Symptoms:
-** Fever
-** Cough
-** Muscle aches
-** Headache
-** Generalised Weakness
-** Breathing difficulty
+     * Fever
+     * Cough
+     * Muscle aches
+     * Headache
+     * Generalised Weakness
+     * Breathing difficulty
 * Complications:
-** Pneumonia
-** Acute Respiratory Syndrome - ARDS
-** Kidney failure
+     * Pneumonia
+     * Acute Respiratory Syndrome - ARDS
+     * Kidney failure
 * Risk factors:
-** Age (The older the risk is)
-** Chronic diseases
-** Diabetes
-** Heart problems
+     * Age (The older the risk is)
+     * Chronic diseases
+     * Diabetes
+     * Heart problems
 * Genre:
-** Female
-** Male
+     * Female
+     * Male
 * Contagion Type:
-** Imported
-** Local Contagion
+     * Imported
+     * Local Contagion
 * Age Group (Ages Affected):
-** 0 - 9
-** 10 - 19
-** 20 - 29
-** 30 - 39
-** 40 - 49
-** 50 - 59
-** 60 - 69
-** 70 - 79
-** 80 - 99
-** > 90
+     * 0 - 9
+     * 10 - 19
+     * 20 - 29
+     * 30 - 39
+     * 40 - 49
+     * 50 - 59
+     * 60 - 69
+     * 70 - 79
+     * 80 - 99
+     * > 90
 
 ## Game Objective
 Contain the spread of the virus
