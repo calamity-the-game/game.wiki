@@ -58,7 +58,7 @@ Any of the following building resources dependencies may change in the future.
      * 10 Lab Techs are needed to create 1 Laboratory
      * Production:
           * Vaccines
-          * Hospital clothes
+          * Hospital Clothes
           * Ventilators
           * Gloves
           * Disinfectant
@@ -93,7 +93,7 @@ It is possible to update the building by always doubling the resources that were
      * Ventilators
      * Masks
      * Disinfectants
-     * Scrubs
+     * Hospital Clothes
      * Gloves
 
 ### Vírus
