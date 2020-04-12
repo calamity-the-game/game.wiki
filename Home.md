@@ -1,16 +1,16 @@
-**# CALAMITY, The Virus Game**
+# **CALAMITY, The Virus Game**
 
 ## Introduction
 This is a browser game, open to everyone that wants to learn a lot about viruses. 
 
 ## Project Stack
 ### Server
-	Developed in node.js with MySql or PostGres. May change if needed. Will expose an REST api in JSON format.
+Developed in node.js with MySql or PostGres. May change if needed. Will expose an REST api in JSON format.
 ### Client
-	Client side in HTML5, CSS and Javascript. May be needed to use AJAX, Webhook, Websockets or other real time communication between client and server.
+Client side in HTML5, CSS and Javascript. May be needed to use AJAX, Webhook, Websockets or other real time communication between client and server.
 
 ## Language
-	Give support to english and portuguese. More languages may become available in the future.
+Give support to english and portuguese. More languages may become available in the future.
 
 ## Player Register
 Player logs in, or selects only one alias, and is assigned a piece of land (you may be able to choose difficulty level) and will have to take care of your population.
