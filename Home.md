@@ -144,7 +144,7 @@ Contain the spread of the virus
 There is a time limit until there is a vaccine, and you win if you reach 0 without the whole country contaminated
 Eliminate the virus completely
 
-## # Player Options
+## Player Options
 (Must vary depending on the state of the player's country)
 * Close borders
 * Isolate infected
