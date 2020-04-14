@@ -137,7 +137,7 @@ It is possible to update the building by always doubling the resources that were
      * 60 - 69
      * 70 - 79
      * 80 - 99
-     * > 90
+     * 90 >
 
 ## Game Objective
 Contain the spread of the virus
