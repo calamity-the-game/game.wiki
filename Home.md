@@ -1,3 +1,6 @@
+![game-logo](https://github.com/calamity-the-game/game/blob/develop/design-assets/logo/PNG/Calamity%20Full.png)
+
+***
 # **CALAMITY, The Virus Game**
 
 ## Introduction
@@ -154,3 +157,5 @@ Eliminate the virus completely
 * Activate different states in the country (state of emergency, disaster, others)
 * Isolate suspects from being infected
 * Close savings (fully / partially)
+
+***
