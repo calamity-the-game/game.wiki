@@ -8,9 +8,14 @@ This is a browser game, open to everyone that wants to learn a lot about viruses
 
 ## Project Stack
 ### Server
-Developed in node.js with MySql or PostGres. May change if needed. Will expose an REST api in JSON format.
+Developed in node.js
+Has for the database service, we will use Cloud Firestore from Firebase.
+Backend to be hosted in Firebase Hosting Service from Firebase.
 ### Client
-Client side in HTML5, CSS and Javascript. May be needed to use AJAX, Webhook, Websockets or other real time communication between client and server.
+Client side in HTML5, CSS and Javascript. Probably node.js will be use too.
+May be needed to use AJAX, Webhook, Websockets or other real time communication between client and server.
+Site to be hosted in Firebase Hosting Service from Firebase.
+Firebase Authentication will be used to give a lot of login possibilities.
 
 ## Language
 Give support to english and portuguese. More languages may become available in the future.
